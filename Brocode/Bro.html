@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Age calculator App</title>
+    <link rel="stylesheet" href="bro.css">
+</head>
+<body>
+    <form action="" class="container">
+        <div class="container-sec">
+            <label for="Day">Day:</label>
+        <input type="text" id="day" placeholder="DD">
+        </div>
+        <div class="container-sec">
+           <label for="">Month:</label>
+        <input type="text" id="month" placeholder="MM">
+        </div>
+         
+         <div class="container-sec">
+           <label for="Day">Year:</label>
+           <input type="text" id="year" placeholder="YYYY">
+         </div>
+        
+        
+    </form>
+    <br>
+    <div class="btn-sec">
+         <hr width="100px" color="black"><button type="submit" class="btn" id="btn" onclick="Display(event)"><img src="/img/icon-arrow.svg" alt=""></button>
+    </div>
+    <div class="results">
+        <p><span id="res-days">--</span>days</p>
+        <p><span id="res-month">--</span>months</p>
+        <p><span id="res-year">--</span>years</p>
+    </div>
+    <script src="bro.js"></script>
+</body>
+</html>
